@@ -6,4 +6,6 @@ redis
 sqlalchemy
 pydantic
 requests
+pytest
+pytest-asyncio
 
